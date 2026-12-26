@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "client_version": "1.0.0",
+  "game_revision": 168061,
+  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/0_SD2_Anime_Toolkit_v1.0.zip",
+  "releases_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases",
+  "updated_at": "2026-12-27",
+  "modules": [
+    {
+      "id": "gfl_ash_unit_cards",
+      "name": "少前 & 灰烬战线 全阵营兵牌美化包",
+      "version": "1.0.0",
+      "game_revision": 168061,
+      "patched_sha256": "bf52486248fd0a148b6fdd5aa383313c2e19ad4d6bbbfbf26ff0d9cecc0c8d10",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/1_GFL_Ash_UnitCards_168061.zip",
+      "zip_sha256": "a4e0f29e51e72d554a695dc18f30a86644e452f1276baea5134553f5136eca45",
+      "zip_bytes": 231818777
+    },
+    {
+      "id": "gfl_ash_radio_voice",
+      "name": "少前 & 灰烬战线 全 24 阵营二战无线电语音包",
+      "version": "1.0.0",
+      "game_revision": 168061,
+      "patched_sha256": "dad6efac3dc816d072d4199bacdc11ec3ffd3215e1c9daaa2f0abcc5b88e321a",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/2_GFL_Ash_RadioVoice_168061.zip",
+      "zip_sha256": "856247a8682b4d02e97f6da6fb3175031b482e13f6a1f0f8ab07f270f9cf2572",
+      "zip_bytes": 104448212
+    },
+    {
+      "id": "radio_fast_cooldown",
+      "name": "战场电台高响应冷却增强（即点即应）",
+      "version": "1.0.0",
+      "game_revision": 168061,
+      "patched_sha256": "99d58980441b52e4072a5e0def306621433570fdfa81ca8de9973a79f4c45a7a",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/3_Radio_FastCooldown_168061.zip",
+      "zip_sha256": "17c21cc818bc2632073ba0f412545e38940b6061f933cafcc891846a78c2a826",
+      "zip_bytes": 277726
+    },
+    {
+      "id": "loli_font_pack",
+      "name": "二次元萌系字体与自定义字库（内置萝莉体）",
+      "version": "1.0.0",
+      "game_revision": 168061,
+      "patched_sha256": "62b87e44fa02ae7d7e346f780d1d31db40125d852df20dc4a7a042b7709d3859",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/4_LoliFont_5Gear_168061.zip",
+      "zip_sha256": "069d06d7a041e9d9d5cfc6178e96bf89b2ceb50716d505e46eeb8e09b0545076",
+      "zip_bytes": 7332011
+    },
+    {
+      "id": "tactical_hud_and_outgame_ui",
+      "name": "战术 HUD 界面美化 & 全动态菜单壁纸套件",
+      "version": "1.0.0",
+      "game_revision": 168061,
+      "patched_sha256": "d9df7fcbc5387a078fcd5a75a6cffd2b0a0b4f275cebc7e8fe00770d8c46bf8e",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/5_Exilium_HUD_DynamicUI_168061.zip",
+      "zip_sha256": "87eeaf9fa140ddcb893d9799f70bcda2d3b085c3a209fe5676e5b1cc60312fe3",
+      "zip_bytes": 61981789
+    },
+    {
+      "id": "6_battlefield_gameplay_ext",
+      "name": "大战场 10v10 与全阵营混编玩法扩展包",
+      "version": "1.0.0",
+      "game_revision": 168061,
+      "patched_sha256": "ecb35db501f459b443dc36c49f08772422955cecf3899297f7a94082d174d06a",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/6_Battlefield_10v10_GameplayExt_168061.zip",
+      "zip_sha256": "d85093b0d4f6abcedfca8247f86c2ab15e8b7dd1d4d0f3f8e7dd02274920e67e",
+      "zip_bytes": 30815752
+    }
+  ]
+}
