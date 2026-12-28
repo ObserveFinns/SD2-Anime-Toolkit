@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "client_version": "1.0.0",
+  "client_version": "1.0.1",
   "game_revision": 168061,
-  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/0_SD2_Anime_Toolkit_v1.0.zip",
+  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.1/0_SD2_Anime_Toolkit_v1.0.1.zip",
   "releases_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "modules": [
     {
       "id": "gfl_ash_unit_cards",
       "name": "少前 & 灰烬战线 全阵营兵牌美化包",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "game_revision": 168061,
-      "patched_sha256": "bf52486248fd0a148b6fdd5aa383313c2e19ad4d6bbbfbf26ff0d9cecc0c8d10",
-      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/1_GFL_Ash_UnitCards_168061.zip",
-      "zip_sha256": "a4e0f29e51e72d554a695dc18f30a86644e452f1276baea5134553f5136eca45",
-      "zip_bytes": 231818777
+      "patched_sha256": "73dd8adad2368b9d0c3e3a4ec244e52651081d64e8210374491fcfc58c7a8e3e",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.1/1_GFL_Ash_UnitCards_168061.zip",
+      "zip_sha256": "a818ec786ca6997b429cfbda383909fd5229a8db7a714027a6ab20527d2f9f37",
+      "zip_bytes": 232758486
     },
     {
       "id": "gfl_ash_radio_voice",
@@ -49,22 +49,22 @@
     {
       "id": "tactical_hud_and_outgame_ui",
       "name": "战术 HUD 界面美化 & 全动态菜单壁纸套件",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "game_revision": 168061,
       "patched_sha256": "d9df7fcbc5387a078fcd5a75a6cffd2b0a0b4f275cebc7e8fe00770d8c46bf8e",
-      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/5_Exilium_HUD_DynamicUI_168061.zip",
-      "zip_sha256": "87eeaf9fa140ddcb893d9799f70bcda2d3b085c3a209fe5676e5b1cc60312fe3",
-      "zip_bytes": 61981789
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.1/5_Exilium_HUD_DynamicUI_168061.zip",
+      "zip_sha256": "9bb9f8e44a242d7c8cb2fc002dfbd9b23330b7e4e62ab284780142d0e103fc3a",
+      "zip_bytes": 62114588
     },
     {
       "id": "6_battlefield_gameplay_ext",
       "name": "大战场 10v10 与全阵营混编玩法扩展包",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "game_revision": 168061,
-      "patched_sha256": "ecb35db501f459b443dc36c49f08772422955cecf3899297f7a94082d174d06a",
-      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/6_Battlefield_10v10_GameplayExt_168061.zip",
-      "zip_sha256": "d85093b0d4f6abcedfca8247f86c2ab15e8b7dd1d4d0f3f8e7dd02274920e67e",
-      "zip_bytes": 30815752
+      "patched_sha256": "86c946c92391be5363a518806a4c7a874719f8caccad2c52663f47e3db7f932d",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.1/6_Battlefield_10v10_GameplayExt_168061.zip",
+      "zip_sha256": "84747c99ec1a4e4ba08512856e2f1951192d29212693492fc0b3e23b2bd0e215",
+      "zip_bytes": 30813717
     }
   ]
 }
