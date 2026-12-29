@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "client_version": "1.0.2",
+  "client_version": "1.0.3",
   "game_revision": 168061,
-  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.2/0_SD2_Anime_Toolkit_v1.0.2.zip",
+  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.3/0_SD2_Anime_Toolkit_v1.0.3.zip",
   "releases_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases",
   "updated_at": "2026-12-29",
   "modules": [
@@ -66,5 +66,7 @@
       "zip_sha256": "84747c99ec1a4e4ba08512856e2f1951192d29212693492fc0b3e23b2bd0e215",
       "zip_bytes": 30813717
     }
-  ]
+  ],
+  "client_zip_sha256": "998897eee9d2f03e7695210bb0f7efc01fcedb4bff1d013728e4ff8ba71e52ea",
+  "client_zip_bytes": 3060765
 }
