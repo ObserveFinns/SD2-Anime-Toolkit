@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "client_version": "1.0.4",
+  "client_version": "1.0.5",
   "game_revision": 168061,
-  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.4/0_SD2_Anime_Toolkit_v1.0.4.zip",
+  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.5/0_SD2_Anime_Toolkit_v1.0.5.zip",
   "releases_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "modules": [
     {
       "id": "gfl_ash_unit_cards",
@@ -67,9 +67,12 @@
       "zip_bytes": 30813717
     }
   ],
-  "client_zip_sha256": "53d19444434b8e9b87a99b949727695be2e18bed13fe772c7bc38fe709c2403e",
-  "client_zip_bytes": 5738418,
-  "voice_full_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.4/7_RadioVoice_FullPreviews_v1.0.4.zip",
+  "client_zip_sha256": "9e872a06204b78516bf7ac8e1c7d47a1e32132f6fae90127f435b64aab7e2499",
+  "client_zip_bytes": 6117752,
+  "voice_full_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/RadioVoice_FullPreviews_1962Clips.zip",
   "voice_full_pack_sha256": "fe125983f654cbafd3ead4f9d60015b4d873344a8551023272a765f590220d81",
-  "voice_full_pack_bytes": 16206533
+  "voice_full_pack_bytes": 16206533,
+  "bgm_goh_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/BGM_Pack_GatesOfHell_4Factions_72Tracks.zip",
+  "bgm_goh_pack_sha256": "a4852e8e15a711503050db0c22433990170cc0f8614e5de7753725ccd4df9f74",
+  "bgm_goh_pack_bytes": 137609121
 }
