@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "client_version": "1.0.6",
+  "client_version": "1.0.7",
   "game_revision": 168061,
-  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.6/0_SD2_Anime_Toolkit_v1.0.6.zip",
+  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.7/0_SD2_Anime_Toolkit_v1.0.7.zip",
   "releases_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "modules": [
     {
       "id": "gfl_ash_unit_cards",
       "name": "少前 & 灰烬战线 全阵营兵牌美化包",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "game_revision": 168061,
-      "patched_sha256": "73dd8adad2368b9d0c3e3a4ec244e52651081d64e8210374491fcfc58c7a8e3e",
-      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.1/1_GFL_Ash_UnitCards_168061.zip",
-      "zip_sha256": "a818ec786ca6997b429cfbda383909fd5229a8db7a714027a6ab20527d2f9f37",
-      "zip_bytes": 232758486
+      "patched_sha256": "38b9ab3473d722cd04eabcfe67b12290d157e5dfd829598e79a356b09a7383af",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.7/1_GFL_Ash_UnitCards_168061.zip",
+      "zip_sha256": "c3b52739bd040da53603958b61def5531517a67682cd34a84924daea2a51a971",
+      "zip_bytes": 233874510
     },
     {
       "id": "gfl_ash_radio_voice",
@@ -67,8 +67,8 @@
       "zip_bytes": 30813717
     }
   ],
-  "client_zip_sha256": "d740d0fe92c694a4f4632d04593a11291f940d9a2e291fe7af15094c1074d711",
-  "client_zip_bytes": 6367339,
+  "client_zip_sha256": "f7ca404b3169839380798b7fad204e71acffcc393ecd31deaff22ef4830a1a44",
+  "client_zip_bytes": 6390247,
   "voice_full_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/RadioVoice_FullPreviews_1962Clips.zip",
   "voice_full_pack_sha256": "fe125983f654cbafd3ead4f9d60015b4d873344a8551023272a765f590220d81",
   "voice_full_pack_bytes": 16206533,
@@ -80,16 +80,16 @@
   "bgm_warno_pack_bytes": 215933615,
   "addon_catalog": [
     {
-      "id": "goh_ww2_adaptive",
+      "id": "ss4_ww2_adaptive",
       "kind": "bgm",
-      "name": "《地狱之门》全 DLC 原声 · 四阵营交响自适应电台包",
-      "version": "1.0.5",
-      "style_tag": "《地狱之门》(Gates of Hell) 全 DLC 原声移植 · 四阵营三阶交响动态切歌 · 共 72 首",
-      "author": "音源移植自《Call to Arms - Gates of Hell》(地狱之门) 本体及全 DLC 原声 · 社区非商用适配",
-      "description": "覆盖局外大厅、战前部署、轴心/苏军/西线盟军/芬兰全部 16 个战场态势槽与胜负结算，支持战况烈度自适应与全曲随机漫游双模式。",
-      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/BGM_Pack_GatesOfHell_4Factions_72Tracks.zip",
-      "zip_sha256": "a4852e8e15a711503050db0c22433990170cc0f8614e5de7753725ccd4df9f74",
-      "size_bytes": 137609121
+      "name": "《突袭 4》全 DLC 原声 · 四阵营三阶叠轨交响电台包",
+      "version": "1.0.6",
+      "style_tag": "《突袭 4》本体+敦刻尔克+芬兰冬季风暴+北非+太平洋全收录 · 原生三阶垂直叠轨交响 + 四挡一键歌单预设 · 共 77 首",
+      "author": "音源移植自《Sudden Strike 4》(突袭 4) 本体及全 4 部 DLC 管弦原声 (Oliverossa & Hungarian Studio Orchestra) · 社区非商用适配",
+      "description": "完整解包还原《突袭 4》底层三阶交响曲库共 77 首，内置「欧陆与芬兰战线标准版（推荐，剔除太平洋和风曲目）/ 欧陆·芬兰·北非扩展版 / 10v10 高燃激战精选 / 全 DLC 典藏完整版」四挡一键歌单槽位。",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/BGM_Pack_SuddenStrike4_4Factions_77Tracks.zip",
+      "zip_sha256": "5024ec36988b81385d82940bb8fc9d84215a70fcbc431eb67ab46400e5c92fde",
+      "size_bytes": 235078500
     },
     {
       "id": "warno_coldwar_synth",
@@ -104,9 +104,34 @@
       "size_bytes": 215933615
     },
     {
+      "id": "goh_ww2_adaptive",
+      "kind": "bgm",
+      "name": "《地狱之门》全 DLC 原声 · 四阵营交响自适应电台包",
+      "version": "1.0.5",
+      "style_tag": "《地狱之门》(Gates of Hell) 全 DLC 原声移植 · 四阵营三阶交响动态切歌 · 共 72 首",
+      "author": "音源移植自《Call to Arms - Gates of Hell》(地狱之门) 本体及全 DLC 原声 · 社区非商用适配",
+      "description": "覆盖局外大厅、战前部署、轴心/苏军/西线盟军/芬兰全部 16 个战场态势槽与胜负结算，支持战况烈度自适应与全曲随机漫游双模式。",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/BGM_Pack_GatesOfHell_4Factions_72Tracks.zip",
+      "zip_sha256": "a4852e8e15a711503050db0c22433990170cc0f8614e5de7753725ccd4df9f74",
+      "size_bytes": 137609121
+    },
+    {
+      "id": "ss4_battlefield_weapon_sfx",
+      "kind": "weapon_sfx",
+      "min_client_version": "1.0.7",
+      "name": "《突袭 4》经典二战枪炮与履带音效包",
+      "version": "1.0.0",
+      "style_tag": "4 大音效分区自由勾选 + 斯图卡“耶利哥号角”考据开关 · 零重哈希双轨合成（需 v1.0.7+ 客户端）",
+      "author": "音源移植自《Sudden Strike 4》(突袭 4) 本体及全 DLC 战场武器音效 · 社区非商用适配",
+      "description": "覆盖轻武器破空、火炮呼啸、爆炸穿甲跳弹与装甲履带四大分区（全 43 型连发机枪/机炮经环绕混响无缝循环校准），零前置独立可用并与模块 2 二次元电台语音双轨无损共存。",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/WeaponSFX_Pack_SuddenStrike4_v1.0.0.zip",
+      "zip_sha256": "e081adcafaf407247cec575a972ced26989f6aac64ab1c3a6d8e25a3d4d26987",
+      "size_bytes": 14941407
+    },
+    {
       "id": "radio_voice_full_previews",
       "kind": "voice_ext",
-      "name": "图鉴扩展：模块 2 全量 1,962 条局内电台语音试听包",
+      "name": "模块 2 附属：全量 1,962 条无截断局内电台语音试听包",
       "version": "1.0.4",
       "style_tag": "全 24 国 157 名角色无截断随机台词 · 0 MB 常驻内存",
       "description": "模块 2（二次元无线电语音）启用玩家可选：解锁军械库战术档案中全部 24 国 157 名角色共 1,962 条局内随机电台台词的完整无截断试听。",
@@ -114,5 +139,11 @@
       "zip_sha256": "fe125983f654cbafd3ead4f9d60015b4d873344a8551023272a765f590220d81",
       "size_bytes": 16206533
     }
-  ]
+  ],
+  "bgm_ss4_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/BGM_Pack_SuddenStrike4_4Factions_77Tracks.zip",
+  "bgm_ss4_pack_sha256": "5024ec36988b81385d82940bb8fc9d84215a70fcbc431eb67ab46400e5c92fde",
+  "bgm_ss4_pack_bytes": 235078500,
+  "sfx_ss4_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/WeaponSFX_Pack_SuddenStrike4_v1.0.0.zip",
+  "sfx_ss4_pack_sha256": "e081adcafaf407247cec575a972ced26989f6aac64ab1c3a6d8e25a3d4d26987",
+  "sfx_ss4_pack_bytes": 14941407
 }
