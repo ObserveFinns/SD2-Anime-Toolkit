@@ -67,8 +67,8 @@
       "zip_bytes": 30813717
     }
   ],
-  "client_zip_sha256": "81a0eb53e6467345ef1f084a1a326ee694d07b19dcc832a20ae7763781226235",
-  "client_zip_bytes": 6367322,
+  "client_zip_sha256": "d740d0fe92c694a4f4632d04593a11291f940d9a2e291fe7af15094c1074d711",
+  "client_zip_bytes": 6367339,
   "voice_full_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/RadioVoice_FullPreviews_1962Clips.zip",
   "voice_full_pack_sha256": "fe125983f654cbafd3ead4f9d60015b4d873344a8551023272a765f590220d81",
   "voice_full_pack_bytes": 16206533,
