@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "client_version": "1.0.5",
+  "client_version": "1.0.6",
   "game_revision": 168061,
-  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.5/0_SD2_Anime_Toolkit_v1.0.5.zip",
+  "client_zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.6/0_SD2_Anime_Toolkit_v1.0.6.zip",
   "releases_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "modules": [
     {
       "id": "gfl_ash_unit_cards",
@@ -67,12 +67,52 @@
       "zip_bytes": 30813717
     }
   ],
-  "client_zip_sha256": "9e872a06204b78516bf7ac8e1c7d47a1e32132f6fae90127f435b64aab7e2499",
-  "client_zip_bytes": 6117752,
+  "client_zip_sha256": "81a0eb53e6467345ef1f084a1a326ee694d07b19dcc832a20ae7763781226235",
+  "client_zip_bytes": 6367322,
   "voice_full_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/RadioVoice_FullPreviews_1962Clips.zip",
   "voice_full_pack_sha256": "fe125983f654cbafd3ead4f9d60015b4d873344a8551023272a765f590220d81",
   "voice_full_pack_bytes": 16206533,
   "bgm_goh_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/BGM_Pack_GatesOfHell_4Factions_72Tracks.zip",
   "bgm_goh_pack_sha256": "a4852e8e15a711503050db0c22433990170cc0f8614e5de7753725ccd4df9f74",
-  "bgm_goh_pack_bytes": 137609121
+  "bgm_goh_pack_bytes": 137609121,
+  "bgm_warno_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/BGM_Pack_WARNO_ColdWar_Synthwave_69Tracks.zip",
+  "bgm_warno_pack_sha256": "5c8ae7b9361381af678323060448dc73cec6fd509cfffb443e3903fec8854afc",
+  "bgm_warno_pack_bytes": 215933615,
+  "addon_catalog": [
+    {
+      "id": "goh_ww2_adaptive",
+      "kind": "bgm",
+      "name": "《地狱之门》全 DLC 原声 · 四阵营交响自适应电台包",
+      "version": "1.0.5",
+      "style_tag": "《地狱之门》(Gates of Hell) 全 DLC 原声移植 · 四阵营三阶交响动态切歌 · 共 72 首",
+      "author": "音源移植自《Call to Arms - Gates of Hell》(地狱之门) 本体及全 DLC 原声 · 社区非商用适配",
+      "description": "覆盖局外大厅、战前部署、轴心/苏军/西线盟军/芬兰全部 16 个战场态势槽与胜负结算，支持战况烈度自适应与全曲随机漫游双模式。",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/BGM_Pack_GatesOfHell_4Factions_72Tracks.zip",
+      "zip_sha256": "a4852e8e15a711503050db0c22433990170cc0f8614e5de7753725ccd4df9f74",
+      "size_bytes": 137609121
+    },
+    {
+      "id": "warno_coldwar_synth",
+      "kind": "bgm",
+      "name": "《WARNO 预先号令》全收录 · 冷战合成波动态电台包",
+      "version": "1.0.6",
+      "style_tag": "80 年代冷战复古 Synthwave / 暗黑电子 · 全阵营通用九阶态势 + 四挡一键歌单预设 · 共 69 首",
+      "author": "音源移植自 Eugen Systems《WARNO》(Ace17 / John 00 Fleming / Audio Network / Panzer 全收录) · 社区非商用适配",
+      "description": "完整收录欧根《WARNO》迄今全部 69 首冷战合成波与电子摇滚曲库（全曲响度均衡校准），内置「局内原版纯享 42 首 / 纯器乐扩展 55 首 / 富尔达高燃 41 首 / 全曲大满贯 69 首」四挡一键歌单槽位。",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/BGM_Pack_WARNO_ColdWar_Synthwave_69Tracks.zip",
+      "zip_sha256": "5c8ae7b9361381af678323060448dc73cec6fd509cfffb443e3903fec8854afc",
+      "size_bytes": 215933615
+    },
+    {
+      "id": "radio_voice_full_previews",
+      "kind": "voice_ext",
+      "name": "图鉴扩展：模块 2 全量 1,962 条局内电台语音试听包",
+      "version": "1.0.4",
+      "style_tag": "全 24 国 157 名角色无截断随机台词 · 0 MB 常驻内存",
+      "description": "模块 2（二次元无线电语音）启用玩家可选：解锁军械库战术档案中全部 24 国 157 名角色共 1,962 条局内随机电台台词的完整无截断试听。",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/RadioVoice_FullPreviews_1962Clips.zip",
+      "zip_sha256": "fe125983f654cbafd3ead4f9d60015b4d873344a8551023272a765f590220d81",
+      "size_bytes": 16206533
+    }
+  ]
 }
