@@ -3,7 +3,7 @@
 > **适配游戏版本**：`Steel Division 2` Steam 最新版 `Rev.168061`  
 > **客户端特性**：纯单文件原生桌面程序（`SD2美化工具包.exe`，无需安装 Python 或额外运行库，双击即开），与《简体中文汉化包》（`ZZ_Win.dat`）**100% 零冲突完美共存**，内置纯净原版自动备份、SHA-256 完整性校验、客户端与单模块解耦的独立在线热更、零前置模块依赖的「战场电台与武器音效合成工坊」、毫秒级 `CNDF` 自定义 HUD 沙盘、真实星级与爆心推演军械库、跨版/Mod 录像扒卡工作台、单分包空间释放与一键无损还原。
 
-👉 **[前往右侧 Releases 发布页下载最新客户端本体](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/latest)** ｜ 🎵 **[前往可选扩展资源专柜 (addon-packs) 按需获取电台 BGM 与武器音效包](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/addon-packs)**
+👉 **[前往右侧 Releases 发布页下载最新客户端本体](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/latest)** ｜ 🎵 **[前往可选扩展资源专柜 (addon-packs) 按需获取电台 BGM 与武器音效包](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/Addon-Packs)**
 
 ---
 
@@ -68,21 +68,21 @@
 ### 二、 核心二次元美化与 10v10 玩法模块（`1_` 至 `6_` 按需选下）
 | 模块分包 (直链下载后点工具箱 `+ 导入/更新分包` 即可) | 体积 | 模块内容说明 |
 | :--- | :---: | :--- |
-| **[1_GFL_Ash_UnitCards_168061.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.7/1_GFL_Ash_UnitCards_168061.zip)** | 223.0 MB | 模块 1（`v1.0.2`）：全 24 阵营 2,108 单位（2,057 张独立 2x 高清重绘）二次元兵牌 + 外置图鉴包 |
+| **[1_GFL_Ash_UnitCards_168061.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/V1.0.7/1_GFL_Ash_UnitCards_168061.zip)** | 223.0 MB | 模块 1（`v1.0.2`）：全 24 阵营 2,108 单位（2,057 张独立 2x 高清重绘）二次元兵牌 + 外置图鉴包 |
 | **[2_GFL_Ash_RadioVoice_168061.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/2_GFL_Ash_RadioVoice_168061.zip)** | 99.6 MB | 模块 2（`v1.0.0`）：全 24 阵营 22,174 条二战野战滤波无线电语音包 |
 | **[3_Radio_FastCooldown_168061.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/3_Radio_FastCooldown_168061.zip)** | 271 KB | 模块 3（`v1.0.0`）：战场电台高响应冷却增强 (点选 0s / 指令 2s) |
 | **[4_LoliFont_5Gear_168061.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.0/4_LoliFont_5Gear_168061.zip)** | 6.99 MB | 模块 4（`v1.0.0`）：内置《萝莉体 第二版》五挡独立可调 & 外部字体导入引擎 |
-| **[5_Exilium_HUD_DynamicUI_168061.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.2/5_Exilium_HUD_DynamicUI_168061.zip)** | 4.99 MB | 模块 5（`v1.0.2`）：《少前2：追放》风战术 HUD（7 套色卡、CNDF 自由调色、16:9 拖拽沙盘与选装信标增强）& 7 挡动态壁纸工坊 |
-| **[6_Battlefield_10v10_GameplayExt_168061.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/v1.0.1/6_Battlefield_10v10_GameplayExt_168061.zip)** | 29.4 MB | 扩展 6（`v1.0.1`）：单机/联机 10v10 二十槽位解锁 & 全阵营自由混编玩法扩展 |
+| **[5_Exilium_HUD_DynamicUI_168061.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/V1.0.2/5_Exilium_HUD_DynamicUI_168061.zip)** | 4.99 MB | 模块 5（`v1.0.2`）：《少前2：追放》风战术 HUD（7 套色卡、CNDF 自由调色、16:9 拖拽沙盘与选装信标增强）& 7 挡动态壁纸工坊 |
+| **[6_Battlefield_10v10_GameplayExt_168061.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/V1.0.1/6_Battlefield_10v10_GameplayExt_168061.zip)** | 29.4 MB | 扩展 6（`v1.0.1`）：单机/联机 10v10 二十槽位解锁 & 全阵营自由混编玩法扩展 |
 
 ### 三、 多风格电台与战场音效自选库 & 模块附属增量包（独立维护 · 免更客户端直导即用）
 | 扩展类别 | 资源包名 | 体积 | 内容说明 |
 | :---: | :--- | :---: | :--- |
-| 动态电台 BGM | **[BGM_Pack_SuddenStrike4_4Factions_77Tracks.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/addon-packs)** | 224.19 MB | 《突袭 4》(Sudden Strike 4) 本体及全 4 部 DLC 原声移植 · 四阵营三阶叠轨交响共 77 首（内置欧陆标准版 / 欧陆北非版 / 10v10 高燃版 / 全 DLC 完整版四挡一键歌单） |
-| 动态电台 BGM | **[BGM_Pack_WARNO_ColdWar_Synthwave_69Tracks.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/addon-packs)** | 205.93 MB | 《WARNO 预先号令》全收录 · 69 首冷战合成波与电子摇滚动态电台包（通用九阶态势 + 四挡一键歌单预设） |
-| 动态电台 BGM | **[BGM_Pack_GatesOfHell_4Factions_72Tracks.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/addon-packs)** | 131.23 MB | 《地狱之门》(Gates of Hell) 全 DLC 原声移植 · 四阵营 16 态势槽共 72 首交响自适应套曲 |
-| 战场武器音效 | **[WeaponSFX_Pack_SuddenStrike4_v1.0.1.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/addon-packs)** | 14.25 MB | 《突袭 4》经典二战枪炮与履带音效包（4 大音效分区自由勾选 + 斯图卡“耶利哥号角”考据开关，零前置独立可用并与模块 2 无损共存，需 `v1.0.7+` 客户端） |
-| 模块 2 附属包 | **[RadioVoice_FullPreviews_1962Clips.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/addon-packs)** | 15.46 MB | 模块 2 启用玩家可选：全 24 国 1,962 条局内随机电台台词完整无截断试听包 |
+| 动态电台 BGM | **[BGM_Pack_SuddenStrike4_4Factions_77Tracks.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/Addon-Packs)** | 224.19 MB | 《突袭 4》(Sudden Strike 4) 本体及全 4 部 DLC 原声移植 · 四阵营三阶叠轨交响共 77 首（内置欧陆标准版 / 欧陆北非版 / 10v10 高燃版 / 全 DLC 完整版四挡一键歌单） |
+| 动态电台 BGM | **[BGM_Pack_WARNO_ColdWar_Synthwave_69Tracks.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/Addon-Packs)** | 205.93 MB | 《WARNO 预先号令》全收录 · 69 首冷战合成波与电子摇滚动态电台包（通用九阶态势 + 四挡一键歌单预设） |
+| 动态电台 BGM | **[BGM_Pack_GatesOfHell_4Factions_72Tracks.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/Addon-Packs)** | 131.23 MB | 《地狱之门》(Gates of Hell) 全 DLC 原声移植 · 四阵营 16 态势槽共 72 首交响自适应套曲 |
+| 战场武器音效 | **[WeaponSFX_Pack_SuddenStrike4_v1.0.1.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/Addon-Packs)** | 14.25 MB | 《突袭 4》经典二战枪炮与履带音效包（4 大音效分区自由勾选 + 斯图卡“耶利哥号角”考据开关，零前置独立可用并与模块 2 无损共存，需 `v1.0.7+` 客户端） |
+| 模块 2 附属包 | **[RadioVoice_FullPreviews_1962Clips.zip](https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/tag/Addon-Packs)** | 15.46 MB | 模块 2 启用玩家可选：全 24 国 1,962 条局内随机电台台词完整无截断试听包 |
 
 ---
 
