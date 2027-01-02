@@ -120,13 +120,13 @@
       "kind": "weapon_sfx",
       "min_client_version": "1.0.7",
       "name": "《突袭 4》经典二战枪炮与履带音效包",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "style_tag": "4 大音效分区自由勾选 + 斯图卡“耶利哥号角”考据开关 · 零重哈希双轨合成（需 v1.0.7+ 客户端）",
       "author": "音源移植自《Sudden Strike 4》(突袭 4) 本体及全 DLC 战场武器音效 · 社区非商用适配",
-      "description": "覆盖轻武器破空、火炮呼啸、爆炸穿甲跳弹与装甲履带四大分区（全 43 型连发机枪/机炮经环绕混响无缝循环校准），零前置独立可用并与模块 2 二次元电台语音双轨无损共存。",
-      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/WeaponSFX_Pack_SuddenStrike4_v1.0.0.zip",
-      "zip_sha256": "e081adcafaf407247cec575a972ced26989f6aac64ab1c3a6d8e25a3d4d26987",
-      "size_bytes": 14941407
+      "description": "覆盖轻武器破空、火炮呼啸、爆炸穿甲跳弹与装甲履带四大分区（v1.0.1 升级：地面多管火箭炮采用出膛筒音+导轨尾啸复合统一音色消除齐射串味，轻重航空火箭弹空地彻底分家，换装 16:9 Steam 官方封面），零前置独立可用并与模块 2 二次元电台语音双轨无损共存。",
+      "zip_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/WeaponSFX_Pack_SuddenStrike4_v1.0.1.zip",
+      "zip_sha256": "17541380a6d4ccf88d13dab38c62cc4d0aa986bb4fbf0b9e98c1083959f59c5f",
+      "size_bytes": 15655241
     },
     {
       "id": "radio_voice_full_previews",
@@ -143,7 +143,7 @@
   "bgm_ss4_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/BGM_Pack_SuddenStrike4_4Factions_77Tracks.zip",
   "bgm_ss4_pack_sha256": "5024ec36988b81385d82940bb8fc9d84215a70fcbc431eb67ab46400e5c92fde",
   "bgm_ss4_pack_bytes": 235078500,
-  "sfx_ss4_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/WeaponSFX_Pack_SuddenStrike4_v1.0.0.zip",
-  "sfx_ss4_pack_sha256": "e081adcafaf407247cec575a972ced26989f6aac64ab1c3a6d8e25a3d4d26987",
-  "sfx_ss4_pack_bytes": 14941407
+  "sfx_ss4_pack_url": "https://github.com/ObserveFinns/SD2-Anime-Toolkit/releases/download/addon-packs/WeaponSFX_Pack_SuddenStrike4_v1.0.1.zip",
+  "sfx_ss4_pack_sha256": "17541380a6d4ccf88d13dab38c62cc4d0aa986bb4fbf0b9e98c1083959f59c5f",
+  "sfx_ss4_pack_bytes": 15655241
 }
